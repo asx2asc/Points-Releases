@@ -1,15 +1,19 @@
 {
   "name": "Merit Tracker",
   "version": "0.5.0",
-  "build": "1f4329192700",
-  "release_date": "2026-11-09",
+  "build": "c43060d4d7e6",
+  "release_date": "2026-12-02",
   "release_url": "https://github.com/asx2asc/Points-Releases",
-  "notes": "Clean school deployment package for v0.5.0 (build 1f4329192700).",
+  "notes": "Clean school deployment package for v0.5.0 (build c43060d4d7e6).",
   "min_python": "3.7.3",
   "previous_builds": [
+    "409c7755dfec",
+    "b4ebf2e1457f",
+    "8065ccb814c3",
+    "1f4329192700",
     "90ab5419a8b2",
     "44cea2168b07",
     "368ddf56329b"
   ],
-  "tests": "The fast tier of tests passed on this copy before it was packaged."
+  "tests": "Tests were not run by the packager: Every fast-tier failure in this environment also fails on main 2489592 (the sandbox runs as root, so permission and lock tests misbehave); the printing, window and entry-point tests changed here pass.."
 }
